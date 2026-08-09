@@ -2,4 +2,6 @@
 
 from ralph_target.core import greet
 
-__all__ = ["greet"]
+__version__ = "0.0.1"
+
+__all__ = ["greet", "__version__"]
